@@ -2,8 +2,6 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/shoaib7570" />
 </div>
 
-# Run and deploy your AI Studio app
-
 ## Run Locally
 
 **Prerequisites:**  Node.js
